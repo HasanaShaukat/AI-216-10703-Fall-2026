@@ -1,0 +1,9 @@
+observation_id,space_id,space_type,observed_date,hour,occupied_seats,seat_capacity,noise_db,temperature_c
+OBS-037,Q101,quiet,2026-10-08,9,-2.0,20,45.0,22.0
+OBS-038,G201,group,2026-10-08,12,25.0,20,58.0,24.0
+OBS-039,Q101,quiet,2026-10-08,9,2.0,0,40.0,22.0
+OBS-040,Q101,computer,2026-10-08,25,5.0,20,51.0,22.0
+OBS-041,Q101,,2026-10-08,12,5.0,20,52.0,23.0
+OBS-042,G201,group,2026-10-08,12,5.0,20,-5.0,23.0
+OBS-043,Q101,computer,2026-10-08,12,5.0,20,55.0,50.0
+OBS-044,Q101,quiet,2026-10-08,9,,20,40.0,22.0

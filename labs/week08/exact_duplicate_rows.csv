@@ -1,0 +1,2 @@
+observation_id,space_id,space_type,observed_date,hour,occupied_seats,seat_capacity,noise_db,temperature_c
+OBS-010,Q102,QUIET,2026-10-05,9,9.0,16,42.4,21.4
